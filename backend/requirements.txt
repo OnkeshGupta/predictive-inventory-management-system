@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+tensorflow
+pandas
+numpy
+joblib
+scikit-learn
+requests
